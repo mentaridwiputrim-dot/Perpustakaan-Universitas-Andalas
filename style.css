@@ -1,0 +1,350 @@
+/* ===== Palet warna ===== */
+:root {
+  --navy-gelap: #0f2a47;
+  --navy: #1d3b5d;
+  --biru: #2a5a8c;
+  --emas: #f2b705;
+  --emas-muda: #fff4cc;
+  --merah: #c8312b;
+  --hijau: #2e7d4f;
+  --latar: #eef3f8;
+  --putih: #ffffff;
+  --teks: #1b2a3a;
+  --teks-pudar: #5a6b7b;
+  --garis: #d5dde5;
+  --bayangan: 0 4px 14px rgba(15, 42, 71, 0.10);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px; 
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #e3ecf5 0%, var(--latar) 300px);
+  color: var(--teks);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(135deg, var(--navy-gelap), var(--biru));
+  color: var(--putih);
+  text-align: center;
+  padding: 36px 20px;
+  border-bottom: 5px solid var(--emas);
+}
+
+header h1 {
+  margin: 0 0 8px;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  color: var(--emas);
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ===== Navigasi ===== */
+nav {
+  background-color: var(--navy-gelap);
+  text-align: center;
+  padding: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav a {
+  display: inline-block;
+  color: var(--putih);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+nav a:hover {
+  background-color: var(--emas);
+  color: var(--navy-gelap);
+}
+
+/* ===== Section (kartu konten) ===== */
+section {
+  background-color: var(--putih);
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 26px;
+  border-radius: 12px;
+  border-top: 4px solid var(--emas);
+  box-shadow: var(--bayangan);
+}
+
+section img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+h2 {
+  color: var(--navy);
+  margin-top: 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--emas-muda);
+}
+
+a {
+  color: var(--biru);
+}
+
+a:hover {
+  color: var(--merah);
+}
+
+/* ===== Tombol ===== */
+.tombol {
+  display: inline-block;
+  background-color: var(--merah);
+  color: var(--putih);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.25s, transform 0.2s, box-shadow 0.2s;
+}
+
+.tombol:hover {
+  background-color: var(--navy);
+  color: var(--putih);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(15, 42, 71, 0.25);
+}
+
+/* ===== Footer ===== */
+footer {
+  background: linear-gradient(135deg, var(--navy-gelap), var(--navy));
+  color: var(--putih);
+  text-align: center;
+  padding: 24px 16px;
+  border-top: 5px solid var(--emas);
+  margin-top: 40px;
+}
+
+footer h2 {
+  color: var(--putih);
+  border-bottom: none;
+}
+
+footer a {
+  color: var(--emas);
+}
+
+footer a:hover {
+  color: var(--putih);
+}
+
+/* ===== Tambahan untuk fitur OPAC dan Peminjaman ===== */
+.catatan {
+  font-size: 13px;
+  color: var(--teks-pudar);
+}
+
+.statistik {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.statistik div {
+  flex: 1;
+  background: linear-gradient(180deg, #f7faff, var(--latar));
+  border: 1px solid var(--garis);
+  border-bottom: 3px solid var(--emas);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.statistik strong {
+  display: block;
+  font-size: 26px;
+  color: var(--navy);
+}
+
+.statistik span {
+  font-size: 13px;
+  color: var(--teks-pudar);
+}
+
+.alat-cari {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.alat-cari input {
+  flex: 1;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #9fb0c1;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background-color: var(--putih);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--biru);
+  box-shadow: 0 0 0 3px rgba(42, 90, 140, 0.20);
+}
+
+.grid-buku {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.kartu-buku {
+  border: 1px solid var(--garis);
+  border-left: 4px solid var(--biru);
+  border-radius: 10px;
+  padding: 16px;
+  background-color: var(--putih);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.kartu-buku:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--bayangan);
+}
+
+.kartu-buku h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: var(--navy);
+}
+
+.kartu-buku p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: var(--teks-pudar);
+}
+
+.kartu-buku .tombol {
+  margin-left: 8px;
+  padding: 6px 14px;
+}
+
+.badge {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 3px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--putih);
+  border-radius: 999px;
+}
+
+.tersedia { background-color: var(--hijau); }
+.dipinjam { background-color: var(--merah); }
+
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+button:disabled {
+  background-color: #b5bec7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+#formPinjam label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+#formPinjam input,
+#formPinjam select {
+  width: 100%;
+}
+
+#formPinjam .tombol {
+  margin-top: 16px;
+}
+
+.pesan {
+  color: var(--hijau);
+  font-weight: bold;
+  background-color: #e6f4ec;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.tabel-bungkus {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--garis);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid var(--garis);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--putih);
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f5f8fb;
+}
+
+tbody tr:hover {
+  background-color: var(--emas-muda);
+}
+
+.tombol-abu {
+  background-color: #6b7a89;
+  color: var(--putih);
+  padding: 8px 14px;
+}
+
+.tombol-abu:hover {
+  background-color: #566574;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 600px) {
+  .alat-cari, .statistik {
+    flex-direction: column;
+  }
+
+  section {
+    margin: 16px 10px;
+    padding: 18px;
+  }
+}
